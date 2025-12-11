@@ -1,0 +1,33 @@
+#box{
+    background-color: rgba(4, 0, 255, 0.696);
+}
+.heading{
+    color:red;
+}
+button{
+    color:black;
+    background-color: green;
+}
+/* *{ 
+    background-color: yellowgreen;
+} */
+p{
+    text-align: left;
+    color: rgb(255, 00, 20);
+}
+h2{
+    text-align:center;
+    text-decoration: underline;
+    /* text-decoration: overline; */
+    /* text-decoration: line-through; */
+    text-decoration: dotted underline;
+
+}
+#outer{
+    font-size :25px; 
+    color: blue;
+}
+#inner{
+    font-size: 10px; 
+    color: rgb(10, 248, 26);
+}

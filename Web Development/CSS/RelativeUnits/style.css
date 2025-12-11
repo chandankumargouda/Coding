@@ -1,0 +1,45 @@
+#box1{
+    height: 100px;
+    width: 100px;
+    background-color: green;
+    font-size: 20px;
+}
+#box2{
+    height: 50%;
+    width: 50%;
+    margin: 24%;
+    background-color: yellow;
+    font-size: 0.5em;
+    width: 5em;
+}
+div{
+    height: 100px;
+    width: 100px;
+    border: 2px solid black;
+    display: inline-block; 
+    background-color: rgb(42, 130, 165);
+}
+/* #one{
+   position: static;
+}
+#two{
+   position: relative;
+   top: 20px;
+   left: 10px;
+   z-index: 1;
+}
+#three{
+   position:absolute;
+   top: 500px;
+   left: 20px;
+   z-index: 3;
+}
+ #four{
+    position:fixed;
+    top: 50px;
+}  */
+#one{
+    background-image: url("chandan_passphoto.jpg");
+    background-size: cover;
+}
+

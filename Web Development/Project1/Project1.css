@@ -1,0 +1,118 @@
+*{
+    margin: 0px;
+    border: 0px;
+}
+.space{
+    width: 700px;
+}
+i{
+    color: white;
+}
+i{
+    position: absolute;
+    left: 30px;
+}
+.s{
+    color: white;
+    background-color: rgb(7, 7, 217);
+    font-weight: 5;
+    font-size: 0.9rem;
+    margin-left: 70px;
+}
+.circle{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    background-image: url(chandan_passphoto.jpg);
+    background-size: cover;
+    margin-left: 100px;
+}
+.nav_bar{
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(7, 7, 217);
+}
+.space1{
+    text-align: end;
+    height: 60px;
+}
+.s1{
+    color: rgb(8, 8, 240);
+    background-color: white;
+    margin-top: 20px;
+    margin-right: 25px;
+    font-size: 0.9rem;
+}
+.application{
+    height: 170px;
+    width: 98%;
+    background-color: rgb(82, 142, 191);
+    margin: 15px;
+    text-align: center;
+    color: white;
+}
+.b{
+    font-size: 0.6rem;
+    padding-top: 20px;
+}
+.Personal{
+    height: 40px;
+    width:98% ;
+    background-color: hsl(213, 96%, 60%);
+    margin: 10px;
+    display: flex;
+    align-items: center;
+    font-weight: 700;
+}
+.main_body{
+    height: 400px;
+    background-color: rgb(200, 242, 228);
+    margin: 15px;
+    padding-top: 3px;
+}
+.c{
+    padding-top: 25px;
+    padding-left: 18px;
+    font-weight: 900;
+}
+sup{
+    color: red;
+}
+.main_body2{
+    display: flex;
+}
+select{
+    font-weight: 100;
+    width: 200px;
+    height: 30px;
+    border: 1px solid black;
+}
+input{
+    width: 200px;
+    height: 25px;
+    border: 1px solid black;
+}
+.please{
+     position: absolute;
+     left: 400px;
+}
+.class1{
+    position: absolute;
+    left: 50px;
+}
+.class2{
+    position: absolute;
+    left: 850px;
+}
+.body1{
+    height: 180px;
+    background-color: rgb(200, 242, 228);
+    margin: 15px;
+    padding-top: 3px;
+} 
+#one{
+    height: 80px;
+    width: 300px;
+}

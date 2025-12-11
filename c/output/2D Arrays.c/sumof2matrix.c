@@ -1,0 +1,30 @@
+#include<stdio.h>
+int main(){
+    int r,c;
+    printf("enter no. of rows");
+    scanf("%d",&r);
+     printf("enter no. of columns");
+    scanf("%d",&c);
+    int arr[r][c];
+    printf("Enter the no of elements of matrix\n");
+    for(int i=0;i<=r-1;i++){
+        for(int j=0;j<=c-1;j++){
+            scanf("%d",&arr[i][j]);
+        }
+    }
+    for(int i=0;i<=r-1;i++){
+        for(int j=0;j<=c-1;j++){
+            printf("%d ",arr[i][j]);
+        }
+        printf("\n");
+    }
+     int sum=0;
+    for(int i=0;i<=r-1;i++){
+        for(int j=0;j<=c-1;j++){
+            sum += arr[i][j];
+        }
+        printf("\n");
+    }
+    printf("sum is %d", sum);
+    return 0;
+}

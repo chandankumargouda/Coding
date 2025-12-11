@@ -1,0 +1,37 @@
+*{
+    padding: 0;
+    margin: 0;
+    color: aliceblue;
+}
+button{
+    background-color: #f08804;
+}
+#one{
+    background-color: #0f1111;
+    height: 60px;
+}
+#logo{
+    color:#f08804;
+    font-size:25px;
+}
+#two{
+    color:black;
+}
+a{
+    margin-right: 200px;
+}
+.class{
+    height: 100px;
+    width: 100px;
+    margin: 5px;
+    display:inline-block; 
+    border: 2px solid black;
+}
+#content{
+    height:630px;
+}
+footer{
+    background-color: #0f1111;
+    color: aliceblue;
+    text-align: center;
+}

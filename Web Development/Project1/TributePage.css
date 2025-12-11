@@ -1,0 +1,52 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+.tributepage{
+    position: absolute;
+    height: 1400px;
+    width: 100%;
+    border: 2px solid black;
+    margin: 20px;
+    background-color: rgb(76, 204, 233);
+}
+.photo{
+    position: absolute;
+    left: 1100px;
+    top: 100px;
+    height: 300px;
+    width: 250px;
+    background-image: url(apjimage.png);
+    background-size: cover;
+    border: 1px solid transparent;
+    border-radius: 50%;
+    box-shadow: 0 0 50px 3px;
+}
+.heading{
+    position: absolute;
+    left: 200px;
+    top: 200px;
+    font-size: 2rem;
+    font-weight: 700;
+}
+#caption{
+    position: absolute;
+    left: -650px;
+    top: 180px;
+    width: 400px;
+    font-size: 1rem;
+}
+.front{
+    background-color: aliceblue;
+    width:  1400px;
+    height: 350px;
+    margin: 80px;
+    border: 2px solid black;
+}
+#tribute-data{
+    position: absolute;
+    left: 100px;
+    top: 500px;
+    width: 1400px;
+    font-size: 1rem;
+}
